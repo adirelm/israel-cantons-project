@@ -67,6 +67,7 @@ MONTHS_HE = ["ינואר", "פברואר", "מרץ", "אפריל", "מאי", "י
 GOVERNMENTS = {
     24: {"he": "ממשלת בנט–לפיד (הממשלה ה־36)", "en": "Bennett–Lapid government (36th)"},
     25: {"he": "ממשלת נתניהו (הממשלה ה־37)", "en": "Netanyahu government (37th)"},
+    26: {"he": "ממשלת איזנקוט (הממשלה ה־38)", "en": "Eisenkot government (38th)"},
 }
 NO_COALITION = {
     21: {"he": "אחרי הבחירות לא קמה ממשלה.", "en": "No government was formed after this election."},

@@ -58,19 +58,19 @@ knesset,letters,name_he,name_en,bloc,coalition,camp
 25,אמת,העבודה,Labor,left,no,change
 25,עם,"רע""ם",Ra'am,arab,no,arab
 25,כן,המחנה הממלכתי,National Unity,center,no,change
-26,מחל,הליכוד,Likud,right,,netanyahu
-26,דרך,ישר! (איזנקוט),Yashar! (Eisenkot),center,,change
-26,רק,ביחד (בנט),Together (Bennett),right,,change
-26,ודם,הרשימה המשותפת,Joint List,arab,,arab
-26,אמת,הדמוקרטים,The Democrats,left,,change
-26,עם,"רע""ם",Ra'am,arab,,arab
-26,ל,ישראל ביתנו,Yisrael Beiteinu,right,,change
-26,ב,עוצמה יהודית,Otzma Yehudit,right,,netanyahu
-26,ג,יהדות התורה,United Torah Judaism,haredi,,netanyahu
-26,שס,"ש""ס",Shas,haredi,,netanyahu
-26,ט,הציונות הדתית-זהות,Religious Zionism–Zehut,right,,netanyahu
-26,די,המילואימניקים והכלכלית,The Reservists and HaKalkalit,center,,
-26,ך,עמך ישראל,Amcha Israel,right,,
-26,נר,צבע שחור - מגן עולם התורה,Black Colour – Shield of the Torah World,haredi,,
-26,זך,הציבור החרדי,The Haredi Public,haredi,,
-26,ני,נעם,Noam,right,,
+26,מחל,הליכוד,Likud,right,no,netanyahu
+26,דרך,ישר! (איזנקוט),Yashar! (Eisenkot),center,yes,change
+26,רק,ביחד (בנט),Together (Bennett),right,yes,change
+26,ודם,הרשימה המשותפת,Joint List,arab,no,arab
+26,אמת,הדמוקרטים,The Democrats,left,yes,change
+26,עם,"רע""ם",Ra'am,arab,no,arab
+26,ל,ישראל ביתנו,Yisrael Beiteinu,right,yes,change
+26,ב,עוצמה יהודית,Otzma Yehudit,right,no,netanyahu
+26,ג,יהדות התורה,United Torah Judaism,haredi,yes,netanyahu
+26,שס,"ש""ס",Shas,haredi,no,netanyahu
+26,ט,הציונות הדתית-זהות,Religious Zionism–Zehut,right,no,netanyahu
+26,די,המילואימניקים והכלכלית,The Reservists and HaKalkalit,center,no,
+26,ך,עמך ישראל,Amcha Israel,right,no,
+26,נר,צבע שחור - מגן עולם התורה,Black Colour – Shield of the Torah World,haredi,no,
+26,זך,הציבור החרדי,The Haredi Public,haredi,no,
+26,ני,נעם,Noam,right,no,

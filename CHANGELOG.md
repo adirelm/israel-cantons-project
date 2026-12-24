@@ -1,5 +1,17 @@
 # Changelog
 
+## December 2026 — the government formed after the 2026 election
+
+The Eisenkot government (38th) won the Knesset's confidence on 10 December 2026, so the coalition-and-opposition view now covers the October 2026 election. Its lists are Yashar, Together, the Democrats, Yisrael Beiteinu and United Torah Judaism; Ra'am voted for the government without joining it and is not counted. Single members of coalition lists who voted against do not change how their list is counted, as in 2021. The cantons are unchanged.
+
+| Canton | 2026 (Eisenkot) |
+|---|---|
+| METRO Tel Aviv | 56.3% |
+| RIGHT Jerusalem & South | 37.2% |
+| RIGHT North | 47.8% |
+| ARAB | 3.1% |
+| HAREDI Cities | 61.4% |
+
 ## November 2026 — the October 2026 election
 
 The official results by locality for the 26th Knesset (Central Elections Committee, `data/raw/elections/knesset_26_oct2026.csv`) join the five earlier elections; all 255 municipalities match. The 2026 lists are in `data/reference/parties.csv` with their blocs and, in a new `camp` column, their camp by the seats won (Netanyahu 53, change 48, Arab 19). Judgement calls: Bennett's Together counts as Right (as Yamina did in 2021), the Reservists (2.7%) as Center and Amcha Israel (1.7%) as Right; neither passed the threshold.

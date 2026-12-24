@@ -128,13 +128,13 @@ def test_coalition_shares_on_the_page_come_from_the_results(towns, cantons, meta
     by_town = {(r.municipality, str(r.knesset)): r.coalition_pct for r in shares.itertuples()}
     for f in towns:
         p = f["properties"]
-        assert set(p["coalition"]) == {"24", "25"}
+        assert set(p["coalition"]) == {"24", "25", "26"}
         for k, v in p["coalition"].items():
             assert v == pytest.approx(by_town[(p["he"], k)], abs=0.051)
     table = pd.read_csv(DATA_PROCESSED / "canton_coalition.csv")
     for r in table.itertuples():
         assert cantons[r.canton]["coalition"][str(r.knesset)] == r.coalition_pct
-    assert set(meta["coalition"]) == {"24", "25"}
+    assert set(meta["coalition"]) == {"24", "25", "26"}
     assert all(meta["coalition"][k]["he"] and meta["coalition"][k]["en"] and meta["coalition"][k]["lists_he"]
                for k in meta["coalition"])
 

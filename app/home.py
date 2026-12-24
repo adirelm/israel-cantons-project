@@ -171,7 +171,7 @@ if assignment is not None:
         )
         st.caption(
             "Share of each canton's valid votes that went to the lists that formed the government after that "
-            + "election: " + " and ".join(f"the {COALITION_GOVERNMENTS[k]} government after {ELECTION_LABELS[k]}"
+            + "election: " + "; ".join(f"the {COALITION_GOVERNMENTS[k]} government after {ELECTION_LABELS[k]}"
                                           for k in wide.columns)
             + ". No government was formed after either 2019 election, and after March 2020 "
             "lists split (Blue and White; Labor–Gesher–Meretz), so their votes cannot be assigned. These shares "

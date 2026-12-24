@@ -231,7 +231,7 @@ def save_canton_tests(elections) -> None:
 
 
 def save_coalition(elections) -> None:
-    """Coalition share of each town and primary canton (2021, 2022): a description, not a clustering input."""
+    """Coalition share of each town and primary canton (2021, 2022, 2026): a description, not a clustering input."""
     shares = coalition_shares(elections)
     shares.round({"coalition_pct": 2}).to_csv(DATA_PROCESSED / "coalition_shares.csv", index=False, encoding="utf-8")
     final = dict(pd.read_csv(DATA_PROCESSED / "cantons_final.csv").values)

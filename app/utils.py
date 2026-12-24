@@ -293,7 +293,7 @@ ELECTION_SPAN = f"{len(ELECTION_LABELS)} Knesset elections ({ELECTION_LABELS[_FI
 
 # Governments formed after each election, whose lists the coalition shares count (the lists are in
 # data/reference/parties.csv); no government formed after either 2019 election, and after 2020 lists split
-COALITION_GOVERNMENTS = {24: "Bennett–Lapid", 25: "Netanyahu"}
+COALITION_GOVERNMENTS = {24: "Bennett–Lapid", 25: "Netanyahu", 26: "Eisenkot"}
 
 
 @st.cache_data
